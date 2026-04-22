@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LinearRegression
 def main():
-    df= pd.read_csv("Final_Marks_Data.csv")
+    df= pd.read_csv("grades.csv")
     df=df.drop_duplicates()
     #allow user to choose what subset they want to be visualized
     print("Choose a subset to see:")
